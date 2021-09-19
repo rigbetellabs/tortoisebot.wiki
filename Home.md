@@ -5,3 +5,7 @@
 The Wiki is divided into several sections as per different topics and is constantly been updated and maintained with new updates by our talented and dedicated 👥 Team at RigBetel Labs LLP. So don't forget to often come here and check on it for the latest and greatest software updates, projects & skills for your TortoiseBot. Also don't forget to 🌟 Star this repository on top-right corner of the screen to show your 💖 Love and Support 🤗 for our Team. 🤩 It will make us happy and encourage us to make and bring more such projects for you. 😍 Click [here]() to get started.
 
 1. [Getting Started]()
+
+[Join]() our community for Free. Post your projects or ask questions if you need any help.
+
+![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/packaging/pack_back.png)
