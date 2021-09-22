@@ -1,0 +1,1 @@
+Lets get started by laying out everything that comes with the TortoiseBot Kit.
