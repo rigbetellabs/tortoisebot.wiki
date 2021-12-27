@@ -1,7 +1,7 @@
 ### Running TortoiseBot on Noetic
 - Dependencies: 
 ```
-sudo apt-get install ros-noetic-map-server ros-noetic-move-base ros-noetic-navigation ros-noetic-dwa-local-planner ros-noetic-ira-laser-tools
+sudo apt-get install ros-noetic-map-server ros-noetic-move-base ros-noetic-navigation ros-noetic-dwa-local-planner ros-noetic-ira-laser-tools ros-noetic-teleop-twist-keyboard
 ```
 
 ### Install Google-Cartographer
