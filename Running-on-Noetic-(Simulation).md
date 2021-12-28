@@ -35,3 +35,24 @@ catkin_make_isolated --install --use-ninja
 source ~/catkin_ws/devel/setup.bash
 source ~/catkin_ws/carto_ws/install_isolated/setup.bash
 ```
+### Demos
+- Generating a MAP 
+```
+roslaunch tortoisebot_gazebo tortoisebot_playground.launch
+roslaunch tortoisebot_firmware server_bringup.launch 
+roslaunch tortoisebot_slam tortoisebot_slam.launch 
+```
+- Control the Robot and create the MAP:
+
+Change the'**_tortoisebot_teleop_key.py_**'
+```
+from this:'#!/usr/bin/env python' 
+to this:'#!/usr/bin/env python3'
+```
+```
+rosrun teleop_twist_keyboard teleop_twist_keyboard.py
+```
+- Save the MAP:
+```
+rosrun map_server map_saver -f ~/map
+```
