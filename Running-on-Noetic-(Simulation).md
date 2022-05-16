@@ -36,6 +36,10 @@ source ~/catkin_ws/devel/setup.bash
 source ~/catkin_ws/carto_ws/install_isolated/setup.bash
 ```
 ### Demos
+- Git Clone The Repo for Noetic
+```
+git clone -b https://github.com/rigbetellabs/tortoisebot.git
+```
 - Generating a MAP 
 ```
 roslaunch tortoisebot_gazebo tortoisebot_playground.launch
