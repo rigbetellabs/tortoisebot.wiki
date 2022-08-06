@@ -33,18 +33,15 @@ go to line number 46 and comment it out
 ```
 <!-- <depend>libabsl-dev</depend> -->
 ```
-then open the package.xml of cartographer_ros
-```
-sudo nano ~/catkin_ws/carto_ws/src/cartographer_ros/cartographer_ros/package.xml
-```
-and comment out the following
-```
-<!-- <depend>pcl_conversions</depend> -->
-<!-- <depend>tf2_eigen</depend> -->
-```
-then cd into src and clone the following repository
+
+then cd into src and clone the following repositories
 ```
 git clone -b melodic-devel https://github.com/ros-perception/perception_pcl.git
+git clone https://github.com/ros-perception/pcl_msgs
+git clone -b melodic-devel https://github.com/jsk-ros-pkg/geometry2_python3.git
+cd gegeometry2_python3
+sudo rm -r jsk_tf2_py_python3
+sudo rm -r tf2_bullet
 ```
 and then go back to carto_ws and run
 ```
@@ -56,7 +53,7 @@ src/cartographer/scripts/install_abseil.sh
 ```
 Run this from carto_ws:
 ```
-catkin_make_isolated --install --use-ninja
+catkin_make_isolated --install --use-ninja -j4 -l4
 ```
 ###  Source both the workspace in the given order:
 ```
