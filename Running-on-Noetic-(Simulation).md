@@ -23,6 +23,34 @@ sudo rosdep init
 rosdep update
 rosdep install --from-paths src --ignore-src --rosdistro=${ROS_DISTRO} -y
 ```
+
+if you face a problem, do the following:
+
+```
+sudo nano ~/catkin_ws/carto_ws/src/cartographer/package.xml
+```
+go to line number 46 and comment it out
+```
+<!-- <depend>libabsl-dev</depend> -->
+```
+then open the package.xml of cartographer_ros
+```
+sudo nano ~/catkin_ws/carto_ws/src/cartographer_ros/cartographer_ros/package.xml
+```
+and comment out the following
+```
+<!-- <depend>pcl_conversions</depend> -->
+<!-- <depend>tf2_eigen</depend> -->
+```
+then cd into src and clone the following repository
+```
+git clone -b melodic-devel https://github.com/ros-perception/perception_pcl.git
+```
+and then go back to carto_ws and run
+```
+rosdep install --from-paths src --ignore-src --rosdistro=${ROS_DISTRO} -y
+```
+
 ```
 src/cartographer/scripts/install_abseil.sh
 ```
