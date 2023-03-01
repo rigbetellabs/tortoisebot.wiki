@@ -38,10 +38,7 @@ then cd into src and clone the following repositories
 ```
 git clone -b melodic-devel https://github.com/ros-perception/perception_pcl.git
 git clone https://github.com/ros-perception/pcl_msgs
-git clone -b melodic-devel https://github.com/jsk-ros-pkg/geometry2_python3.git
-cd gegeometry2_python3
-sudo rm -r jsk_tf2_py_python3
-sudo rm -r tf2_bullet
+git clone -b noetic-devel https://github.com/jsk-ros-pkg/geometry2_python3.git
 ```
 and then go back to carto_ws and run
 ```
