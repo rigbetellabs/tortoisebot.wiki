@@ -53,10 +53,9 @@ Run this from carto_ws:
 catkin_make_isolated --install --use-ninja -j4 -l4
 ```
 ###  Source both the workspace in the given order:
-```
-[source ~/catkin_ws/devel/setup.bash
-source ~/catkin_ws/carto_ws/install_isolated/setup.bash](http://wiki.ros.org/catkin/Tutorials/workspace_overlaying)
-```
+
+(http://wiki.ros.org/catkin/Tutorials/workspace_overlaying)
+First source the _**carto_ws**_,
 Now we need to overlay the catkin_ws so delete the _devel_ and _build_ folder from _**catkin_ws**_ and then redo _**catkin_make**_
 then source your main catkin_ws
 ```
