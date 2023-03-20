@@ -110,6 +110,8 @@ ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=True explora
 
 #### Obtain the IP from the app as given in the tortoisebot setup document
 
+https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/001.jpeg
+
 #### Use below command to connect with real robot ( run on pc terminal 1)
 
 ````
