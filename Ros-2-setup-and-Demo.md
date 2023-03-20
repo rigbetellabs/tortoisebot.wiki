@@ -1,4 +1,4 @@
-# Wifi setup on Robot for ros2
+# 1.1 Wifi setup on Robot for ros2
 
 #### Add wifi ssid and password in the image file
 
@@ -37,7 +37,7 @@ network:
 6) Press cntr + x    - to exit
 7) Detach the card reader
 
-# 1.1 Simulation 
+# 1.2 Simulation 
 
 ## Gazebo Simulation,Sensor data visualization and Teleoperation
 
@@ -105,7 +105,7 @@ ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=True explora
 - everytime you open a new terminal,source the terminal for ros2 galactic and the ros2 workspace.
 
 
-# 1.1 Real Robot
+# 1.3 Real Robot
 
 #### Obtain the IP from the app as given in the tortoisebot setup document
 
