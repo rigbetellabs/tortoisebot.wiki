@@ -119,19 +119,17 @@ password - raspberry
 
 ## Real Robot and sensor data visualization
 
-#### 1. To source the ros2 and workspace run the below command (run on robot terminal 1 )
+#### 1. To source the ros2 and workspace run the below command ( run on robot terminal 1 )
 
 ````
 galactic
 ````
-
 #### 2. Real robot and sensor data visualization and differential run ( run on robot terminal 1 )
 
 ````
 ros2 launch tortoisebot_bringup bringup.launch.py use_sim_time:=False
 ````
-
-#### 3. Source the ros2 and workspace  (run on pc terminal 1)
+#### 3. Source the ros2 and workspace  ( run on pc terminal 1)
  
 #### 4. Teleoperation (run on pc terminal 1)
 
@@ -144,18 +142,19 @@ ros2 run teleop_twist_keyboard teleop_twist_keayboard
 ros2 run tortoisebot_control teleop_twist_keayboard
 ````
 
-#### 5. Source the ros2 and workspace (run on pc terminal 2 )
 
-#### 6. To view sensor data (run on pc terminal 2)
+#### 5. Source the ros2 and workspace ( run on pc terminal 2 )
+
+#### 6. To view sensor data ( run on pc terminal 2)
 
 ````
 ros2 launch tortoisebot_description rviz.launch.py 
 ````
 
 
-## Real robot and navigation in exploration mode 
+## Real robot and Navigation in Exploration mode 
 
-#### 1. To source the ros2 and workspace run the command (run on robot terminal 1 )
+#### 1. To source the ros2 and workspace run the command ( run on robot terminal 1 )
 
 ```
 galactic
@@ -182,21 +181,21 @@ ros2 launch tortoisebot_description rviz.launch.py
 galactic
 ````
 
-#### 2. Start the real robot sensors and slam (run on robot terminal 1 )
+#### 2. Start the real robot sensors and slam ( run on robot terminal 1 )
 
 ````
 ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=False exploration:=True
 ````
 
-#### 3. Source the ros2 and workspace (on pc terminal 1 )
+#### 3. Source the ros2 and workspace ( on pc terminal 1 )
 
-#### 4. To view sensor data (run on pc terminal 1 ) 
+#### 4. To view sensor data ( run on pc terminal 1 ) 
 
 ````
 ros2 launch tortoisebot_description rviz.launch.py 
 ````
 
-#### 5. Source the ros2 and workspace (on pc terminal 2 )
+#### 5. Source the ros2 and workspace ( on pc terminal 2 )
 
 #### 6. Teleop for mapping (run on pc terminal 2 ) 
 
@@ -205,27 +204,27 @@ ros2 run teleop_twist_keyboard teleop_twist_keayboard
 ````
 
 
-#### 7. To source the ros2 and workspace run the command (run on robot terminal 2 )
+#### 7. To source the ros2 and workspace run the command ( run on robot terminal 2 )
 
 ````
 galactic
 ````
 
-#### 8. To save the map (on robot terminal 2 )
+#### 8. To save the map ( on robot terminal 2 )
 
 ````
 ros2 run nav2_map_server map_saver_cli -f /path_to_map/name_of_map_file.yaml
 ````
 
-#### 9. Close everything (from robot terminal and pc terminal)
+#### 9. Close everything ( from robot terminal and pc terminal)
 
-#### 10. Passing map to navigation (map based navigation) (on robot terminal 1 )
+#### 10. Passing map to navigation (map based navigation) ( on robot terminal 1 )
 
 ````
 ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=False exploration:=False map:=/home/../map_file_name.yaml
 ````
 
-#### 11. To view sensor data and navigation (on pc terminal 1 ) 
+#### 11. To view sensor data and navigation ( on pc terminal 1 ) 
 
 ````
 ros2 launch tortoisebot_description rviz.launch.py 
