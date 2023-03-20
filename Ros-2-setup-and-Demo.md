@@ -59,9 +59,9 @@ ros2 run teleop_twist_keyboard teleop_twist_keayboard
 
 ## Simulation and Navigation in Exploration mode
 
-#####  1. Source the ros2 and workspace (run on pc terminal 1)
+####  1. Source the ros2 and workspace (run on pc terminal 1)
  
-##### 2. Run the Simulation and Autonomous Navigation in Exploration mode (run on pc terminal 1)
+#### 2. Run the Simulation and Autonomous Navigation in Exploration mode (run on pc terminal 1)
 
 ````
 ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=True exploration:=True
