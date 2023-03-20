@@ -48,6 +48,7 @@ network:
 ````
 ros2 launch tortoisebot_bringup bringup.launch.py use_sim_time:=True
 ````
+
 #### 3. Source the ros2 and workspace
 
 #### 4. Teleoperation (run on pc terminal 2)
