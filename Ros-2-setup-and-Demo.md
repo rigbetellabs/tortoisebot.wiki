@@ -120,6 +120,7 @@ ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=True explora
 ssh tortoisebot@192.168.0.120
 ````
 password - raspberry
+
 ![Rpi-ipaddress](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/rpi_ip.jpeg)
 
 ## Real Robot and sensor data visualization
