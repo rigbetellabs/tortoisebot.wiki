@@ -5,7 +5,6 @@
 1) Connect sd card to pc using card reader
 2) Navigate to writable /etc/netplan/
 3) Open terminal in current location and Edit 50-cloud-init.yaml using below command OR edit in windows
-4) 
 ```
 sudo nano 50-cloud-init.yaml
 ````
@@ -48,6 +47,7 @@ network:
 ````
 ros2 launch tortoisebot_bringup bringup.launch.py use_sim_time:=True
 ````
+![Gazebo and Rviz ](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/sim_world_rviz.jpeg)
 
 #### 3. Source the ros2 and workspace
 
@@ -67,16 +67,18 @@ ros2 run teleop_twist_keyboard teleop_twist_keayboard
 ````
 ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=True exploration:=True
 ````
+![Gazebo n Rviz Giving a Goal](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/giving_a_goal.jpeg)
 
 ## Simulation and Slam 
 
-#### 1. Source the ros2 and workspace by below command (run on pc terminal 1)
+#### 1. Source the ros2 and workspace by the below command (run on pc terminal 1)
  
 #### 2. Start the Gazebo simulation and Slam (run on pc terminal 1)
 
 ````
 ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=True exploration:=True
 ````
+![Exploration Sim Rviz and Gazebo](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/sensor_viz.jpeg)
 
 #### 3. Source the ros2 and workspace (run on pc terminal 2)
  
@@ -88,16 +90,16 @@ ros2 run teleop_twist_keyboard teleop_twist_keayboard
 
 #### 5. Source the ros2 and workspace (run on pc terminal 3)
 
-#### 6. To save the map (give proper location of map) (run on pc terminal 3)
+#### 6. To save the map (give the proper location of the map) (run on pc terminal 3)
 
 ````
 ros2 run nav2_map_server map_saver_cli -f /path_to_map/name_of_map_file.yaml
 ````
 #### 7. Close Everything
 
-#### 8. Source the ros2 and workspace by below command (run on pc terminal 1)
+#### 8. Source the ros2 and workspace by the below command (run on pc terminal 1)
  
-#### 9. Passing Map to Navigation (map based navigation) (run on pc terminal 1)
+#### 9. Passing Map to Navigation (map-based navigation) (run on pc terminal 1)
 
 ````
 ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=True exploration:=False map:=/home/../map_file_name.yaml
@@ -112,17 +114,17 @@ ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=True explora
 
 ![https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/001.jpeg](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/001.jpeg)
 
-#### Use below command to connect with real robot ( run on pc terminal 1)
+#### Use the below command to connect with the real robot ( run on pc terminal 1)
 
 ````
 ssh tortoisebot@192.168.0.120
 ````
 password - raspberry
-
+![Rpi-ipaddress](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/rpi_ip.jpeg)
 
 ## Real Robot and sensor data visualization
 
-#### 1. To source the ros2 and workspace run the below command ( run on robot terminal 1 )
+#### 1. To source, the ros2 and workspace run the below command ( run on robot terminal 1 )
 
 ````
 galactic
@@ -132,6 +134,7 @@ galactic
 ````
 ros2 launch tortoisebot_bringup bringup.launch.py use_sim_time:=False
 ````
+![TTB IRL](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/irl_robot_00.jpeg)
 #### 3. Source the ros2 and workspace  ( run on pc terminal 1)
  
 #### 4. Teleoperation (run on pc terminal 1)
@@ -153,7 +156,7 @@ ros2 run tortoisebot_control teleop_twist_keayboard
 ````
 ros2 launch tortoisebot_description rviz.launch.py 
 ````
-
+![Robot IRL VIZ](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/irl_robot_viz.jpeg)
 
 ## Real robot and Navigation in Exploration mode 
 
@@ -174,7 +177,7 @@ ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=False explor
 ````
 ros2 launch tortoisebot_description rviz.launch.py 
 ````
-
+![TTB View Sensor Data](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/irl_viz_02.jpeg)
 
 ## Real Robot and Slam 
 
