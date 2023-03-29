@@ -212,4 +212,4 @@ source <your workspace directory>/install/local_setup.bash
 ````
 ros2 launch tortoisebot_description rviz.launch.py 
 ````
-## WOHOO!! You are now a Tortoisebot Expert!
+## Cheers!! You are now a Tortoisebot Expert!
