@@ -78,6 +78,16 @@ ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=True explora
   ````
 ros2 run nav2_map_server map_saver_cli -f /path_to_map/name_of_map_file.yaml
   ````
+You'll be able to see something similar to this on your terminal:
+  ````
+kartik@kartik:~/Desktop/rigbetel_labs/tortoisebot_ws$ ros2 run nav2_map_server map_saver_cli -f /home/kartik/Desktop/rigbetel_labs/tortoisebot_ws/src/tortoisebot/tortoisebot_bringup/maps/room2.yaml
+[INFO] [1680187250.898838998] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1680187250.898933015] [map_saver]: Creating
+[INFO] [1680187250.899004279] [map_saver]: Saving map from 'map' topic to '/home/kartik/Desktop/rigbetel_labs/tortoisebot_ws/src/tortoisebot/tortoisebot_bringup/maps/room2.yaml' file
+  ````
 #### 5. And voila! You have saved the map!
 #### 6. Lastly, when you are done having fun, close everything! 
 #### Remember:
