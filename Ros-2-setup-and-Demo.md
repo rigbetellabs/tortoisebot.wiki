@@ -35,7 +35,7 @@ Type this command in another terminal:
   ````
 ros2 launch tortoisebot_bringup bringup.launch.py use_sim_time:=True
   ````
-  ![Gazebo and Rviz ](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/sim_world_rviz.jpeg)
+  ![Gazebo and Rviz ](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/tortoisebotbringup.png?h=50&w=50)
 
 #### 3. Look at that! You have a Tortoisebot running in Gazebo and Rviz! You can visualize its sensor data too! Now, let's get ready for teleoperation. 
 Type this command in another terminal:
@@ -43,6 +43,7 @@ Type this command in another terminal:
 ros2 run teleop_twist_keyboard teleop_twist_keyboard 
   ````
 #### 4. Whoop whoop! You are now teleoperating the Tortoisebot!
+![Gazebo n Rviz Giving a Goal](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/gifs/tortoisebot-teleop.gif)
 #### 5. Let's move on to simulation and navigation in exploration mode! 
 Type this command in another terminal:
   ````
@@ -50,7 +51,7 @@ ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=True explora
   ````
 #### 6. Woohoo! The Tortoisebot is exploring the simulated environment autonomously! You can give it a goal to navigate to as well! Check out the following image:
 
-![Gazebo n Rviz Giving a Goal](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/giving_a_goal.jpeg)
+![Gazebo n Rviz Giving a Goal](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/gifs/navigation.gif)
 
 
 
@@ -69,8 +70,9 @@ ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=True explora
   ````
 
 #### 3. Whoa! The Tortoisebot is now mapping the environment! You can teleoperate it to map the environment even better! 
-Check out the following image:
-  ![Exploration Sim Rviz and Gazebo](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/sensor_viz.jpeg)
+
+
+  ![Exploration Sim Rviz and Gazebo](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/gifs/mapping.gif)
 
 #### 4. Let's save the map now! Type this command in another terminal:
   ````
