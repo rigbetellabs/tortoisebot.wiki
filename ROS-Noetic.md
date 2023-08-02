@@ -66,6 +66,10 @@ cd ~/catkin_ws/
 catkin_make
 ```
 
+```
+~/catkin_ws/devel/setup.bash
+```
+
 ## 5.2 Simulation
 
 Let's first start with setting up the **Simulation** and getting a gist of the surrounding. This is not a necessary step, but we recommend it so that you get a complete **3D View** of the surroundings and understand it.
