@@ -39,7 +39,7 @@ This connects a specific terminal on your PC to the robot so that you can run co
 To do that, open up a terminal on your PC, type the following command and replace the IP address section with your Raspberry Pi's IP.
 
 ```
-ssh pi@192.168.1.28
+ssh tortoisebot@192.168.1.28
 ```
 
 And then when it prompts for the **password**, type -" **raspberry** " (if you have changed the password then type the respective password) and hit enter.\
