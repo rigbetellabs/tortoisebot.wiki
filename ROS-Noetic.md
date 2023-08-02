@@ -48,6 +48,20 @@ tortoisebot@ubuntu
 
 Now, in this case, our Robot is our master. So you need to make sure that roscore or a roslaunch file is running on your pi before you run anything on the PC's terminal or else it won't work!
 
+## Create ros workspace
+```
+source /opt/ros/noetic/setup.bash
+```
+````
+mkdir -p ~/catkin_ws/src
+```
+```
+cd ~/catkin_ws/
+```
+```
+catkin_make
+```
+
 ## 5.2 Simulation
 
 Let's first start with setting up the **Simulation** and getting a gist of the surrounding. This is not a necessary step, but we recommend it so that you get a complete **3D View** of the surroundings and understand it.
