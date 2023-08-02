@@ -48,8 +48,9 @@ tortoisebot@ubuntu
 
 Now, in this case, our Robot is our master. So you need to make sure that roscore or a roslaunch file is running on your pi before you run anything on the PC's terminal or else it won't work!
 
-## Create ros workspace
+## Create ROS Workspace
 
+Source ROS Noetic
 ```
 source /opt/ros/noetic/setup.bash
 ```
@@ -65,7 +66,7 @@ cd ~/catkin_ws/
 ```
 catkin_make
 ```
-
+Source The Workspace
 ```
 ~/catkin_ws/devel/setup.bash
 ```
