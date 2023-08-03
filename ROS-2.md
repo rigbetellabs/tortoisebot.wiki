@@ -28,6 +28,30 @@ wlan0:
 
 - #### The above steps will add your WiFi network credentials to the robot's configuration file, allowing it to connect to your WiFi network.
 
+## Create ROS Workspace
+
+Source ROS 2
+```
+source /opt/ros/galactic/setup.bash
+```
+
+```
+mkdir -p ~/ros2_ws/src
+```
+
+```
+cd ~/ros2_ws/
+```
+
+```
+colcon build
+```
+Source The Workspace
+```
+~/ros2_ws/install/setup.bash
+```
+
+
 # 1.2 Simulation 
 
 ## Get your Tortoisebot running in Simulation!
