@@ -160,6 +160,28 @@ If using Virtual Machine image:
 - **password**: tortoisebot
 
 *** 
+## Create ROS Workspace
+
+Source ROS Noetic
+```
+source /opt/ros/noetic/setup.bash
+```
+
+```
+mkdir -p ~/catkin_ws/src
+```
+
+```
+cd ~/catkin_ws/
+```
+
+```
+catkin_make
+```
+Source The Workspace
+```
+~/catkin_ws/devel/setup.bash
+```
 
 # 5. Running Demos
 
