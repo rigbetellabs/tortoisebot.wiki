@@ -1,4 +1,4 @@
-# Under Devlopment
+# Under Devlopment - look for ros2 setup and demo
 
 # 1.1 Get your Tortoisebot Ready for action
 
