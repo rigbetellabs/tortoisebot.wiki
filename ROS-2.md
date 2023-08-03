@@ -28,7 +28,7 @@ wlan0:
 
 - #### The above steps will add your WiFi network credentials to the robot's configuration file, allowing it to connect to your WiFi network.
 
-## Create ROS Workspace
+## Create ROS 2 Workspace
 
 Source ROS 2
 ```
