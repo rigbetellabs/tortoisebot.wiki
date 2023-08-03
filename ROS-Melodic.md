@@ -1,4 +1,4 @@
-# Under devlopment 
+# Under devlopment - look for server pc setup and demos
 
 ## 3.1 Loading Raspberry Pi Image on your SD card
 
