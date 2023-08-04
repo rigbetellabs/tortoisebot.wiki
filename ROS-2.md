@@ -1,6 +1,6 @@
 # Under Devlopment - look for ros2 setup and demo
-
-# 1.1 Get your Tortoisebot Ready for action
+# 1. Get your Tortoisebot Ready for action
+# 1.1 Wifi Setup
 
 #### Setting up your wifi ssid and password in the image file
 
@@ -28,9 +28,8 @@ wlan0:
 
 - #### The above steps will add your WiFi network credentials to the robot's configuration file, allowing it to connect to your WiFi network.
 
-## Create ROS 2 Workspace
+## 2. Create ROS 2 Workspace
 
-Source ROS 2
 ```
 source /opt/ros/galactic/setup.bash
 ```
@@ -46,16 +45,16 @@ cd ~/ros2_ws/
 ```
 colcon build
 ```
-Source The Workspace
+
 ```
 ~/ros2_ws/install/setup.bash
 ```
-Install Dependancies
+## 3.Install Dependancies
 
 ```
 sudo apt install ros-galactic-joint-state-publisher ros-galactic-robot-state-publisher ros-galactic-cartographer ros-galactic-cartographer-ros ros-galactic-gazebo-plugins ros-galactic-teleop-twist-keyboard  ros-galactic-teleop-twist-joy ros-galactic-xacro ros-galactic-nav2* ros-galactic-urdf 
 ```
-Clone Repository
+## 4. Clone Repository
 
 ```
 cd ~/ros2_ws/src
