@@ -1,7 +1,7 @@
 # Under Development - you can refer to ros2 setup and demo
 
-## 1. Wifi And Master Slave
-# 1.1 Get your Tortoisebot Ready for action
+# 1. Wifi And Master Slave
+# 1.1 wifi Setup
 
 #### Setting up your wifi ssid and password in the image file
 
@@ -28,10 +28,6 @@ wlan0:
 7. Safely eject the SD card from your computer and insert it into the robot.
 
 - #### The above steps will add your WiFi network credentials to the robot's configuration file, allowing it to connect to your WiFi network.
-
-# TortoiseBot DEMO Guide
-Let us explore some applications of TortoiseBot and understand how to perform Mapping, SLAM, etc on it.
-
 
 
 ## 1.2 Configure Master-Slave Communication in Tortoisebot: 
