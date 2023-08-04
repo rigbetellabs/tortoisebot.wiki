@@ -157,7 +157,12 @@ source /opt/ros/noetic/setup.bash
 ```
 source ~/catkin_ws/devel/setup.bash
 ```
-## 6. Connecting to Robot
+# 6. Running Demos
+
+# TortoiseBot DEMO Guide
+Let us explore some applications of TortoiseBot and understand how to perform Mapping, SLAM, etc on it.
+
+## 6.1 Connecting to Robot
 
 The first thing you need to do is to access your robot through **SSH**.\
 This connects a specific terminal on your PC to the robot so that you can run commands in the robot's terminal.\
@@ -173,7 +178,7 @@ tortoisebot@ubuntu
 
 Now, in this case, our Robot is our master. So you need to make sure that roscore or a roslaunch file is running on your pi before you run anything on the PC's terminal or else it won't work!
 
-## 7. Simulation
+## 6.2 Simulation
 
 Let's first start with setting up the **Simulation** and getting a gist of the surrounding. This is not a necessary step, but we recommend it so that you get a complete **3D View** of the surroundings and understand it.
 
@@ -203,7 +208,7 @@ and then control the robot using the keys printed on the terminal to move the ro
 
 ![https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/002.png](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/002.png)
 
-## 8. Setting Up TortoiseBot
+## 6.3 Setting Up TortoiseBot
 
 Firstly, you should initialize the robot and all its **sensors**. To do so, enter the following in the **raspberry pi terminal.**
 
@@ -221,7 +226,7 @@ There you have your Robot ready to **go!!!**
 
 For using the **Camera Node**  and its Visualisation in **RQT Image View** run the following command and then subscribe to /camera topic  ****
 
-## 5.4 Visualizing Sensor Data
+## 6.4 Visualizing Sensor Data
 
 Now that everything is set up, you can visualize data from various sensors on your robot like **LiDAR** and **Camera**. To visualize the data, we will be using **RViz**. To open up RViz, run the following command on your PC's terminal
 
@@ -254,7 +259,7 @@ rosrun tortoisebot_control tortoisebot_teleop_key.py
 
 ![https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/005.png](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/005.png)
 
-## 5.5 Generating Map of the Surrounding
+## 6.5 Generating Map of the Surrounding
 
 To generate a map of the surrounding, first, run the bringup.launch on Robot's terminal
 
@@ -294,7 +299,7 @@ rosrun map_server map_saver -f my_map
 
 Now a pgm and yml file of your map will be created in the maps folder
 
-## 5.6 Heading towards Autonomous Navigation
+## 6.6 Heading towards Autonomous Navigation
 
 Once we have generated our map, we are all set to automatically navigate our robot in the surrounding without any human intervention. To run the autonomous navigation script, first, make sure your robot is placed just on the **central zebra crossing** and then run the following command on the robot's terminal to start the robot.
 
