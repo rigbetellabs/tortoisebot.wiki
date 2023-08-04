@@ -183,6 +183,30 @@ Source The Workspace
 ~/catkin_ws/devel/setup.bash
 ```
 
+Clone Repository
+
+```
+cd ~/catkin_ws/src
+```
+```
+git clone https://github.com/rigbetellabs/tortoisebot.git
+```
+```
+cd ~/catkin_ws/
+```
+
+```
+catkin_make
+```
+```
+source /opt/ros/noetic/setup.bash
+```
+```
+source ~/catkin_ws/devel/setup.bash
+```
+
+
+
 # 5. Running Demos
 
 # TortoiseBot DEMO Guide
