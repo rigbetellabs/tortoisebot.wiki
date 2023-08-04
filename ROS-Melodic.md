@@ -1,6 +1,6 @@
-# Under devlopment - look for server pc setup and demos
-## 1. Wifi And Master Slave
-## 1.1 Loading Raspberry Pi Image on your SD card
+# Under development - look for server pc setup and demos
+## 1. Wifi Setup And Master-Slave Communication
+## 1.1 Loading Raspberry Pi Image on your SD Card
 
 If you are already using the SD card provided in the TortoiseBot package, you can skip this step. 
 But if you're building your own TortoiseBot, or have managed to screw up the inbuilt OS provided in the TortoiseBot package then you can use this step to load up the Raspberry Pi Image on your SD card. 
