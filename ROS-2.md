@@ -1,6 +1,6 @@
-# Under Devlopment - look for ros2 setup and demo
-# 1. Get your Tortoisebot Ready for action
-# 1.1 Wifi Setup
+# Under Development - look for ros2 setup and demo
+#  Get your Tortoisebot Ready for action
+# 1. Wifi Setup
 
 #### Setting up your wifi ssid and password in the image file
 
@@ -49,7 +49,7 @@ colcon build
 ```
 ~/ros2_ws/install/setup.bash
 ```
-## 3.Install Dependancies
+## 3. Install Dependencies
 
 ```
 sudo apt install ros-galactic-joint-state-publisher ros-galactic-robot-state-publisher ros-galactic-cartographer ros-galactic-cartographer-ros ros-galactic-gazebo-plugins ros-galactic-teleop-twist-keyboard  ros-galactic-teleop-twist-joy ros-galactic-xacro ros-galactic-nav2* ros-galactic-urdf 
