@@ -127,7 +127,6 @@ If using Virtual Machine image:
 
 ## Create ROS Workspace
 
-Source ROS Noetic
 ```
 source /opt/ros/noetic/setup.bash
 ```
