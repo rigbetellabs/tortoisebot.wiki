@@ -51,16 +51,20 @@ Source The Workspace
 ~/ros2_ws/install/setup.bash
 ```
 Install Dependancies
+
 ```
-sudo apt-get install ros-noetic-joy ros-noetic-teleop-twist-joy ros-noetic-teleop-twist-keyboard ros-noetic-amcl ros-noetic-map-server ros-noetic-move-base ros-noetic-urdf ros-noetic-xacro ros-noetic-rqt-image-view ros-noetic-gmapping ros-noetic-navigation ros-noetic-joint-state-publisher ros-noetic-robot-state-publisher ros-noetic-slam-gmapping ros-noetic-dwa-local-planner ros-noetic-joint-state-publisher-gui
+sudo apt install ros-galactic-joint-state-publisher ros-galactic-robot-state-publisher ros-galactic-cartographer ros-galactic-cartographer-ros ros-galactic-gazebo-plugins ros-galactic-teleop-twist-keyboard  ros-galactic-teleop-twist-joy ros-galactic-xacro ros-galactic-nav2* ros-galactic-urdf 
 ```
 Clone Repository
 
 ```
 cd ~/ros2_ws/src
 ```
+
 ```
-git clone -b ros2-galactic https://github.com/rigbetellabs/tortoisebot.git```
+git clone -b ros2-galactic https://github.com/rigbetellabs/tortoisebot.git
+```
+
 ```
 cd ~/ros2_ws/
 ```
@@ -68,9 +72,11 @@ cd ~/ros2_ws/
 ```
 colcon build
 ```
+
 ```
 source /opt/ros/galactic/setup.bash
 ```
+
 ```
 source ~/ros2_ws/install/setup.bash
 ```
