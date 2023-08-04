@@ -1,6 +1,6 @@
 # Under Development - you can refer to ros2 setup and demo
 
-
+## 1. Wifi And Master Slave
 # 1.1 Get your Tortoisebot Ready for action
 
 #### Setting up your wifi ssid and password in the image file
