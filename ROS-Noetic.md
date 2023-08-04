@@ -82,6 +82,13 @@ cd ~/catkin_ws/src
 ```
 git clone -b noetic https://github.com/rigbetellabs/tortoisebot.git
 ```
+```
+cd ~/catkin_ws/
+```
+
+```
+catkin_make
+```
 
 ## 5.2 Simulation
 
