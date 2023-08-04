@@ -79,6 +79,9 @@ Clone Repository
 ```
 cd ~/catkin_ws/src
 ```
+```
+git clone -b noetic https://github.com/rigbetellabs/tortoisebot.git
+```
 
 ## 5.2 Simulation
 
