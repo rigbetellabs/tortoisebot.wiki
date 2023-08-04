@@ -160,9 +160,8 @@ If using a Virtual Machine image:
 - **password**: tortoisebot
 
 *** 
-## Create ROS Workspace
+## 3. Create ROS Workspace
 
-Source ROS Noetic
 ```
 source /opt/ros/noetic/setup.bash
 ```
@@ -178,16 +177,17 @@ cd ~/catkin_ws/
 ```
 catkin_make
 ```
-Source The Workspace
+
 ```
 ~/catkin_ws/devel/setup.bash
 ```
-Install Dependancies
+
+## 4. Install Dependencies
 ```
 sudo apt-get install ros-melodic-joy ros-melodic-teleop-twist-joy ros-melodic-teleop-twist-keyboard ros-melodic-amcl ros-melodic-map-server ros-melodic-move-base ros-melodic-urdf ros-melodic-xacro ros-melodic-rqt-image-view ros-melodic-gmapping ros-melodic-navigation ros-melodic-joint-state-publisher ros-melodic-robot-state-publisher ros-melodic-slam-gmapping ros-melodic-dwa-local-planner ros-melodic-joint-state-publisher-gui ros-melodic-cartographer-ros ros-melodic-cartographer-rviz
 ```
 
-Clone Repository
+## 5. Clone Repository
 
 ```
 cd ~/catkin_ws/src
