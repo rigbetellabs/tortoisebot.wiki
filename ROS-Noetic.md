@@ -89,6 +89,13 @@ cd ~/catkin_ws/
 ```
 catkin_make
 ```
+```
+source /opt/ros/noetic/setup.bash
+```
+```
+~/catkin_ws/devel/setup.bash
+```
+
 
 ## 5.2 Simulation
 
