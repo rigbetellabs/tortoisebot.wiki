@@ -93,7 +93,7 @@ catkin_make
 source /opt/ros/noetic/setup.bash
 ```
 ```
-~/catkin_ws/devel/setup.bash
+source ~/catkin_ws/devel/setup.bash
 ```
 
 
