@@ -32,21 +32,7 @@ wlan0:
 # TortoiseBot DEMO Guide
 Let us explore some applications of TortoiseBot and understand how to perform Mapping, SLAM, etc on it.
 
-## 5.1 Connecting to Robot
 
-The first thing you need to do is to access your robot through **SSH**.\
-This connects a specific terminal on your PC to the robot so that you can run commands in the robot's terminal.\
-To do that, open up a terminal on your PC, type the following command and replace the IP address section with your Raspberry Pi's IP.
-
-```
-ssh tortoisebot@192.168.1.28
-```
-
-And then when it prompts for the **password**, type -" **raspberry** " (if you have changed the password then type the respective password) and hit enter.\
-There you are inside the brain of the robot. You can check it with the name on the terminal as 
-tortoisebot@ubuntu
-
-Now, in this case, our Robot is our master. So you need to make sure that roscore or a roslaunch file is running on your pi before you run anything on the PC's terminal or else it won't work!
 
 ## 3.4 Configure Master-Slave Communication in Tortoisebot: 
 
