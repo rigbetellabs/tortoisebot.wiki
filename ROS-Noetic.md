@@ -48,6 +48,83 @@ tortoisebot@ubuntu
 
 Now, in this case, our Robot is our master. So you need to make sure that roscore or a roslaunch file is running on your pi before you run anything on the PC's terminal or else it won't work!
 
+## 3.4 Configure Master-Slave Communication in Tortoisebot: 
+
+_**Pre-requisites:**_ Must have ROS installed!!
+
+For communication with the **TortoiseBot** we need to establish a **Master-Slave** Communication. This can be done in either of the two ways:
+1. Opening the **_.bashrc_** file manually
+- Open the **_home directory_** of your Raspberry Pi.
+- Press **Ctrl + H** to unhide the files as **_.bashrc_** is a hidden file
+- Add the below commands at the end of **_.bashrc_**
+```
+export ROS_MASTER_URI=http://{ip of TortoiseBot}:11311
+export ROS_HOSTNAME={ip of TortoiseBot} 
+```
+- Please change the {ip of TortoiseBot} section with the IP address of your TortoiseBot found earlier.
+- Save and exit the file
+
+2. Or by using a Terminal
+- Open a new terminal on your Raspberry Pi.
+- Copy the following commands and paste them into the terminal.
+- Change the IP address section with your robot's IP and hit enter to execute them. 
+```bash
+ echo "export ROS_MASTER_URI=http://{ip of TortoiseBot}":11311 >> ~/.bashrc
+```
+```bash 
+echo "export ROS_HOSTNAME={ip of TortoiseBot}" >> ~/.bashrc
+```
+
+Once done restart your existing terminals
+
+*** 
+
+# 4. Server PC Setup
+## 4.1 Configure Master-Slave Communication on System (Laptop/PC): 
+
+_**Pre-requisites:**_ Must have ROS installed!!
+
+For communication with the **TortoiseBot** we need to establish a **Master-Slave** Communication between TortoiseBot and our system.
+
+
+### 4.1.1 **For Dual Booted system**
+
+This can be done in either of the two ways:
+1. Opening the **_.bashrc_** file manually
+- Open the **_home directory_** of your system (Laptop / PC / VM).
+- Press **Ctrl + H** to unhide the files as **_.bashrc_** is a hidden file
+- Add the below commands at the end of **_.bashrc_**
+```
+export ROS_MASTER_URI=http://{ip of TortoiseBot}:11311
+export ROS_HOSTNAME={ip of System} 
+```
+- Please change the {ip of TortoiseBot} section with the IP address of your TortoiseBot found earlier.
+- And please change the {ip of system} section with the IP address of your Laptop/PC.
+- Save and exit the file
+
+2. Or by using a Terminal
+- Open a new terminal on your system (Laptop / PC / VM).
+- Copy the following commands and paste them into the terminal.
+- Change the IP address section with your robot and system's IP appropriately and hit enter to execute them. 
+```bash
+ echo "export ROS_MASTER_URI=http://{ip of TortoiseBot}":11311 >> ~/.bashrc
+```
+```bash 
+echo "export ROS_HOSTNAME={ip of System}" >> ~/.bashrc
+```
+Once done restart your existing terminals
+
+### 4.1.2 **For Virtual Machine setup**
+If using Virtual Machine image:
+- [Download](https://drive.google.com/drive/folders/1D-jwICnHz-bt0atKJ7oDziDb-vxjzIzQ?usp=sharing) this specific pre-setup Virtual machine Image which is zipped and then unzip into a folder on your PC.
+- [Download](https://www.vmware.com/in/products/workstation-player/workstation-player-evaluation.html) and open VMware Workstation Player
+- Choose '_Open a Virtual Machine_' 
+- Select the downloaded '_TortoiseBot by RigBetel Labs.ovf_' file, making sure all the downloaded files are in the same directory from where you open the '.ovf' file.
+- **username**: rigbetellabs
+- **password**: tortoisebot
+
+*** 
+
 ## Create ROS Workspace
 
 Source ROS Noetic
