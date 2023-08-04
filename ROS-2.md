@@ -80,7 +80,7 @@ source /opt/ros/galactic/setup.bash
 source ~/ros2_ws/install/setup.bash
 ```
 
-# 1.2 Simulation 
+# 5. Simulation 
 
 ## Get your Tortoisebot running in Simulation!
 
@@ -161,7 +161,7 @@ That's it! Have fun exploring and mapping with the Tortoisebot!
 
 
 
-# 1.3 Real Robot
+# 6. Real Robot
 
 ### Here's a guide to help you connect with your real robot and have some fun exploring its capabilities.
 
