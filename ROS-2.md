@@ -50,7 +50,30 @@ Source The Workspace
 ```
 ~/ros2_ws/install/setup.bash
 ```
+Install Dependancies
+```
+sudo apt-get install ros-noetic-joy ros-noetic-teleop-twist-joy ros-noetic-teleop-twist-keyboard ros-noetic-amcl ros-noetic-map-server ros-noetic-move-base ros-noetic-urdf ros-noetic-xacro ros-noetic-rqt-image-view ros-noetic-gmapping ros-noetic-navigation ros-noetic-joint-state-publisher ros-noetic-robot-state-publisher ros-noetic-slam-gmapping ros-noetic-dwa-local-planner ros-noetic-joint-state-publisher-gui
+```
+Clone Repository
 
+```
+cd ~/ros2_ws/src
+```
+```
+git clone -b ros2-galactic https://github.com/rigbetellabs/tortoisebot.git```
+```
+cd ~/ros2_ws/
+```
+
+```
+colcon build
+```
+```
+source /opt/ros/galactic/setup.bash
+```
+```
+source ~/ros2_ws/install/setup.bash
+```
 
 # 1.2 Simulation 
 
