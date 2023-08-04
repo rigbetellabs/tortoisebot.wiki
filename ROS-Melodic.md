@@ -1,6 +1,6 @@
 # Under devlopment - look for server pc setup and demos
 
-## 3.1 Loading Raspberry Pi Image on your SD card
+## 1.1 Loading Raspberry Pi Image on your SD card
 
 If you are already using the SD card provided in the TortoiseBot package, you can skip this step. 
 But if you're building your own TortoiseBot, or have managed to screw up the inbuilt OS provided in the TortoiseBot package then you can use this step to load up the Raspberry Pi Image on your SD card. 
@@ -17,7 +17,7 @@ Step 5: Now go to the storage option and click on your SD card as shown.
 
 Step 6: Now click on write, wait for a few moments before the OS is loaded to the SD card properly, and then you're good to go.
 
-## 3.2 Configure your SD Card with your Wi-Fi Connection
+## 1.2 Configure your SD Card with your Wi-Fi Connection
 
 This step is important so that your TortoiseBot will know your Wi-Fi Name and Password and will connect to it automatically whenever you start it in order to operate. By connecting to Wi-Fi, you can either use SSH communication from your PC's terminal to access the robot and give it commands or directly use [VNC Viewer](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiE97Cbl5zzAhXLxzgGHdx-CQAQFnoECAgQAw&url=https%3A%2F%2Fwww.realvnc.com%2Fen%2Fconnect%2Fdownload%2Fviewer%2F&usg=AOvVaw0UTdY8kQhw7EWigV5-iC08) to have a complete Desktop Experience of TortoiseBot on your PC. 
 
@@ -63,7 +63,7 @@ network={
 ![https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/005.png](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/005.png)
 
 - Now place the SD Card back in Raspberry Pi and power up your ROBOT!
-## 3.3 Configure Pi with VNC
+## 1.3 Configure Pi with VNC
 
 ***
 - Use the [Android App to Find IP](https://play.google.com/store/apps/details?id=com.whousemywifi.wifiscanner.networkscanner)
@@ -84,7 +84,7 @@ Look for the Raspberry IP address and use it to log into the VNC
 
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/004.jpg)
 
-## 3.4 Configure Master-Slave Communication in Tortoisebot: 
+## 1.4 Configure Master-Slave Communication in Tortoisebot: 
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
@@ -115,15 +115,15 @@ Once done restart your existing terminals
 
 *** 
 
-# 4. Server PC Setup
-## 4.1 Configure Master-Slave Communication on System (Laptop/PC): 
+# 2. Server PC Setup
+## 2.1 Configure Master-Slave Communication on System (Laptop/PC): 
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
 For communication with the **TortoiseBot** we need to establish a **Master-Slave** Communication between TortoiseBot and our system.
 
 
-### 4.1.1 **For Dual Booted system**
+### 2.1.1 **For Dual Booted system**
 
 This can be done in either of the two ways:
 1. Opening the **_.bashrc_** file manually
@@ -150,8 +150,8 @@ echo "export ROS_HOSTNAME={ip of System}" >> ~/.bashrc
 ```
 Once done restart your existing terminals
 
-### 4.1.2 **For Virtual Machine setup**
-If using Virtual Machine image:
+### 2.1.2 **For Virtual Machine setup**
+If using a Virtual Machine image:
 - [Download](https://drive.google.com/drive/folders/1D-jwICnHz-bt0atKJ7oDziDb-vxjzIzQ?usp=sharing) this specific pre-setup Virtual machine Image which is zipped and then unzip into a folder on your PC.
 - [Download](https://www.vmware.com/in/products/workstation-player/workstation-player-evaluation.html) and open VMware Workstation Player
 - Choose '_Open a Virtual Machine_' 
