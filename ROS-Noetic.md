@@ -34,7 +34,7 @@ Let us explore some applications of TortoiseBot and understand how to perform Ma
 
 
 
-## 3.4 Configure Master-Slave Communication in Tortoisebot: 
+## 1.2 Configure Master-Slave Communication in Tortoisebot: 
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
@@ -65,15 +65,15 @@ Once done restart your existing terminals
 
 *** 
 
-# 4. Server PC Setup
-## 4.1 Configure Master-Slave Communication on System (Laptop/PC): 
+# 2. Server PC Setup
+## 2.1 Configure Master-Slave Communication on System (Laptop/PC): 
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
 For communication with the **TortoiseBot** we need to establish a **Master-Slave** Communication between TortoiseBot and our system.
 
 
-### 4.1.1 **For Dual Booted system**
+### 2.1.1 **For Dual Booted system**
 
 This can be done in either of the two ways:
 1. Opening the **_.bashrc_** file manually
@@ -100,7 +100,7 @@ echo "export ROS_HOSTNAME={ip of System}" >> ~/.bashrc
 ```
 Once done restart your existing terminals
 
-### 4.1.2 **For Virtual Machine setup**
+### 2.1.2 **For Virtual Machine setup**
 If using Virtual Machine image:
 - [Download](https://drive.google.com/drive/folders/1D-jwICnHz-bt0atKJ7oDziDb-vxjzIzQ?usp=sharing) this specific pre-setup Virtual machine Image which is zipped and then unzip into a folder on your PC.
 - [Download](https://www.vmware.com/in/products/workstation-player/workstation-player-evaluation.html) and open VMware Workstation Player
@@ -111,7 +111,7 @@ If using Virtual Machine image:
 
 *** 
 
-## Create ROS Workspace
+## 3. Create ROS Workspace
 
 ```
 source /opt/ros/noetic/setup.bash
@@ -128,15 +128,15 @@ cd ~/catkin_ws/
 ```
 catkin_make
 ```
-Source The Workspace
+
 ```
 ~/catkin_ws/devel/setup.bash
 ```
-Install Dependancies
+## 4. Install Dependencies
 ```
 sudo apt-get install ros-noetic-joy ros-noetic-teleop-twist-joy ros-noetic-teleop-twist-keyboard ros-noetic-amcl ros-noetic-map-server ros-noetic-move-base ros-noetic-urdf ros-noetic-xacro ros-noetic-rqt-image-view ros-noetic-gmapping ros-noetic-navigation ros-noetic-joint-state-publisher ros-noetic-robot-state-publisher ros-noetic-slam-gmapping ros-noetic-dwa-local-planner ros-noetic-joint-state-publisher-gui
 ```
-Clone Repository
+## 5. Clone Repository
 
 ```
 cd ~/catkin_ws/src
@@ -157,7 +157,7 @@ source /opt/ros/noetic/setup.bash
 ```
 source ~/catkin_ws/devel/setup.bash
 ```
-## 5.1 Connecting to Robot
+## 6. Connecting to Robot
 
 The first thing you need to do is to access your robot through **SSH**.\
 This connects a specific terminal on your PC to the robot so that you can run commands in the robot's terminal.\
@@ -173,7 +173,7 @@ tortoisebot@ubuntu
 
 Now, in this case, our Robot is our master. So you need to make sure that roscore or a roslaunch file is running on your pi before you run anything on the PC's terminal or else it won't work!
 
-## 5.2 Simulation
+## 7. Simulation
 
 Let's first start with setting up the **Simulation** and getting a gist of the surrounding. This is not a necessary step, but we recommend it so that you get a complete **3D View** of the surroundings and understand it.
 
@@ -203,7 +203,7 @@ and then control the robot using the keys printed on the terminal to move the ro
 
 ![https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/002.png](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/002.png)
 
-## 5.3 Setting Up TortoiseBot
+## 8. Setting Up TortoiseBot
 
 Firstly, you should initialize the robot and all its **sensors**. To do so, enter the following in the **raspberry pi terminal.**
 
