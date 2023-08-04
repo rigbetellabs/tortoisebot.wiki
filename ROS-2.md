@@ -158,9 +158,6 @@ source <your workspace directory>/install/local_setup.bash
   ````
 That's it! Have fun exploring and mapping with the Tortoisebot!
 
-
-
-
 # 6. Real Robot
 
 ### Here's a guide to help you connect with your real robot and have some fun exploring its capabilities.
@@ -192,15 +189,15 @@ ros2 launch tortoisebot_bringup bringup.launch.py use_sim_time:=False
 ````
 ![TTB IRL](https://github.com/rigbetellabs/tortoisebot_docs/blob/ros2/imgs/tortoiseBot_demo/irl_robot_00.jpeg)
 
-And voila! Your tortoisebot is up and running! Now lets command the robot to move using our PC!
+And voila! Your tortoisebot is up and running! Now let's command the robot to move using our PC!
 
-#### 3. Open a new terminal on PC and fire up the ROS2 using the following command:
+#### 3. Open a new terminal on the PC and fire up the ROS2 using the following command:
   ````
 source /opt/ros/galactic/setup.bash
 source <your workspace directory>/install/local_setup.bash
   ````
  
-#### 4. Now lets teleoperate the tortoisebot.
+#### 4. Now let's teleoperate the tortoisebot.
 Enter the following command on the PC terminal:
 
 ````
@@ -214,7 +211,7 @@ ros2 run tortoisebot_control teleop_twist_keyboard
 And now you can see your tortoisebot move as you wish!
 #### You can also visualize what your robot sees using the following steps:
 
-#### 5. Open another terminal on PC and source the ROS2 on it
+#### 5. Open another terminal on the PC and source the ROS2 on it
 
 #### 6. To visualize the sensor data, enter the following:
 
@@ -235,7 +232,7 @@ galactic
 ````
 ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=False exploration:=True
 ````
-The tortoisebot has now started mapping the environment! You can visualize it and follwing this:
+The tortoisebot has now started mapping the environment! You can visualize it and follow this:
 #### 3. Open a PC terminal and source the ROS2 and your workspace
   ````
 source /opt/ros/galactic/setup.bash
@@ -254,28 +251,28 @@ ros2 launch tortoisebot_description rviz.launch.py
 ### Time to save your MAP!
 
 
-#### 7. Open a new terminal on your robot using ssh and source the ROS2:
+#### 5. Open a new terminal on your robot using ssh and source the ROS2:
 
 ````
 galactic
 ````
 
-#### 8. Save the map of your room with this!
+#### 6. Save the map of your room with this!
 
 ````
 ros2 run nav2_map_server map_saver_cli -f /path_to_map/name_of_map_file.yaml
 ````
 
-#### 9. Close everything ( from robot terminal and pc terminal)
+#### 7. Close everything ( from the robot terminal and pc terminal)
 
-#### 10. Opening your map the next time you launch your robot
+#### 8. Opening your map the next time you launch your robot
 
 ````
 ros2 launch tortoisebot_bringup autobringup.launch.py use_sim_time:=False exploration:=False map:=/home/../map_file_name.yaml
 ````
 - Note: Make sure the tortoisebot is placed at approximately the same position as when it was while starting the mapping
 
-#### 11. Visualize the robot on your PC using your PC terminal:
+#### 9. Visualize the robot on your PC using your PC terminal:
   ````
 source /opt/ros/galactic/setup.bash
 source <your workspace directory>/install/local_setup.bash
