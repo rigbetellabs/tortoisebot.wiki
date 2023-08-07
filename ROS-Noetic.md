@@ -54,9 +54,10 @@ catkin_make
 ```
 ## 4. Install Dependencies
 
-## Cartographer Installation
+## 4.1 Cartographer Installation
 ## https://github.com/rigbetellabs/tortoisebot/wiki/Cartographer-Setup-ROS-Noetic
 
+## 4.2 Other Dependencies 
 ```
 sudo apt-get install ros-noetic-joy ros-noetic-teleop-twist-joy ros-noetic-teleop-twist-keyboard ros-noetic-amcl ros-noetic-map-server ros-noetic-move-base ros-noetic-urdf ros-noetic-xacro ros-noetic-rqt-image-view ros-noetic-gmapping ros-noetic-navigation ros-noetic-joint-state-publisher ros-noetic-robot-state-publisher ros-noetic-slam-gmapping ros-noetic-dwa-local-planner ros-noetic-joint-state-publisher-gui
 ```
