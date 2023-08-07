@@ -281,4 +281,9 @@ source <your workspace directory>/install/local_setup.bash
 ````
 ros2 launch tortoisebot_description rviz.launch.py 
 ````
+### If using multiple robots set separate Domain Id for each robot using the below command for separate control.
+```
+export ROS_DOMAIN_ID=0
+```
+
 ## Cheers!! You are now a Tortoisebot Expert!
