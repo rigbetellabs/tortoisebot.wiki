@@ -1,4 +1,17 @@
 # Under development - look for server pc setup and demos
+
+
+### 2.1.2 **For Virtual Machine setup**
+If using a Virtual Machine image:
+- [Download](https://drive.google.com/drive/folders/1D-jwICnHz-bt0atKJ7oDziDb-vxjzIzQ?usp=sharing) this specific pre-setup Virtual machine Image which is zipped and then unzip into a folder on your PC.
+- [Download](https://www.vmware.com/in/products/workstation-player/workstation-player-evaluation.html) and open VMware Workstation Player
+- Choose '_Open a Virtual Machine_' 
+- Select the downloaded '_TortoiseBot by RigBetel Labs.ovf_' file, making sure all the downloaded files are in the same directory from where you open the '.ovf' file.
+- **username**: rigbetellabs
+- **password**: tortoisebot
+
+*** 
+
 ## 1. Wifi Setup And Master-Slave Communication
 ## 1.1 Loading Raspberry Pi Image on your SD Card
 
@@ -150,16 +163,6 @@ echo "export ROS_HOSTNAME={ip of System}" >> ~/.bashrc
 ```
 Once done restart your existing terminals
 
-### 2.1.2 **For Virtual Machine setup**
-If using a Virtual Machine image:
-- [Download](https://drive.google.com/drive/folders/1D-jwICnHz-bt0atKJ7oDziDb-vxjzIzQ?usp=sharing) this specific pre-setup Virtual machine Image which is zipped and then unzip into a folder on your PC.
-- [Download](https://www.vmware.com/in/products/workstation-player/workstation-player-evaluation.html) and open VMware Workstation Player
-- Choose '_Open a Virtual Machine_' 
-- Select the downloaded '_TortoiseBot by RigBetel Labs.ovf_' file, making sure all the downloaded files are in the same directory from where you open the '.ovf' file.
-- **username**: rigbetellabs
-- **password**: tortoisebot
-
-*** 
 ## 3. Create ROS Workspace
 
 ```
