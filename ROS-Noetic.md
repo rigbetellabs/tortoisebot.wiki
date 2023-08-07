@@ -28,8 +28,6 @@ wlan0:
 
 - #### The above steps will add your WiFi network credentials to the robot's configuration file, allowing it to connect to your WiFi network.
 
-
-
 # 2. Create ROS Workspace
 
 ```
@@ -51,16 +49,8 @@ catkin_make
 ```
 ~/catkin_ws/devel/setup.bash
 ```
-# 3. Install Dependencies
 
-## 3.1 Cartographer Installation
-## https://github.com/rigbetellabs/tortoisebot/wiki/Cartographer-Setup-ROS-Noetic
-
-## 3.2 Other Dependencies 
-```
-sudo apt-get install ros-noetic-joy ros-noetic-teleop-twist-joy ros-noetic-teleop-twist-keyboard ros-noetic-amcl ros-noetic-map-server ros-noetic-move-base ros-noetic-urdf ros-noetic-xacro ros-noetic-rqt-image-view ros-noetic-gmapping ros-noetic-navigation ros-noetic-joint-state-publisher ros-noetic-robot-state-publisher ros-noetic-slam-gmapping ros-noetic-dwa-local-planner ros-noetic-joint-state-publisher-gui
-```
-# 4. Clone Repository
+# 3. Clone Repository
 
 ```
 cd ~/catkin_ws/src
@@ -81,7 +71,15 @@ source /opt/ros/noetic/setup.bash
 ```
 source ~/catkin_ws/devel/setup.bash
 ```
+# 4. Install Dependencies
 
+## 4.1 Cartographer Installation
+## https://github.com/rigbetellabs/tortoisebot/wiki/Cartographer-Setup-ROS-Noetic
+
+## 4.2 Other Dependencies 
+```
+sudo apt-get install ros-noetic-joy ros-noetic-teleop-twist-joy ros-noetic-teleop-twist-keyboard ros-noetic-amcl ros-noetic-map-server ros-noetic-move-base ros-noetic-urdf ros-noetic-xacro ros-noetic-rqt-image-view ros-noetic-gmapping ros-noetic-navigation ros-noetic-joint-state-publisher ros-noetic-robot-state-publisher ros-noetic-slam-gmapping ros-noetic-dwa-local-planner ros-noetic-joint-state-publisher-gui
+```
 
 # 5. Configure Master-Slave Communication in Tortoisebot: 
 
