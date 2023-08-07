@@ -30,7 +30,7 @@ wlan0:
 
 
 
-## 2. Create ROS Workspace
+# 2. Create ROS Workspace
 
 ```
 source /opt/ros/noetic/setup.bash
@@ -60,7 +60,7 @@ catkin_make
 ```
 sudo apt-get install ros-noetic-joy ros-noetic-teleop-twist-joy ros-noetic-teleop-twist-keyboard ros-noetic-amcl ros-noetic-map-server ros-noetic-move-base ros-noetic-urdf ros-noetic-xacro ros-noetic-rqt-image-view ros-noetic-gmapping ros-noetic-navigation ros-noetic-joint-state-publisher ros-noetic-robot-state-publisher ros-noetic-slam-gmapping ros-noetic-dwa-local-planner ros-noetic-joint-state-publisher-gui
 ```
-## 4. Clone Repository
+# 4. Clone Repository
 
 ```
 cd ~/catkin_ws/src
@@ -83,7 +83,7 @@ source ~/catkin_ws/devel/setup.bash
 ```
 
 
-## 5. Configure Master-Slave Communication in Tortoisebot: 
+# 5. Configure Master-Slave Communication in Tortoisebot: 
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
