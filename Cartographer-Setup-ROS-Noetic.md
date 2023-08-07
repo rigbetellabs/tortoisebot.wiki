@@ -76,11 +76,6 @@ roslaunch tortoisebot_slam tortoisebot_slam.launch
 ```
 - Control the Robot and create the MAP:
 
-Change the'**_tortoisebot_teleop_key.py_**'
-```
-from this:'#!/usr/bin/env python' 
-to this:'#!/usr/bin/env python3'
-```
 ```
 rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 ```
