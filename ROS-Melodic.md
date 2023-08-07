@@ -97,6 +97,59 @@ Look for the Raspberry IP address and use it to log into the VNC
 
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/004.jpg)
 
+
+## 3. Create ROS Workspace
+
+```
+source /opt/ros/noetic/setup.bash
+```
+
+```
+mkdir -p ~/catkin_ws/src
+```
+
+```
+cd ~/catkin_ws/
+```
+
+```
+catkin_make
+```
+
+```
+~/catkin_ws/devel/setup.bash
+```
+
+## 4. Install Dependencies
+```
+sudo apt-get install ros-melodic-joy ros-melodic-teleop-twist-joy ros-melodic-teleop-twist-keyboard ros-melodic-amcl ros-melodic-map-server ros-melodic-move-base ros-melodic-urdf ros-melodic-xacro ros-melodic-rqt-image-view ros-melodic-gmapping ros-melodic-navigation ros-melodic-joint-state-publisher ros-melodic-robot-state-publisher ros-melodic-slam-gmapping ros-melodic-dwa-local-planner ros-melodic-joint-state-publisher-gui ros-melodic-cartographer-ros ros-melodic-cartographer-rviz
+```
+
+## 5. Clone Repository
+
+```
+cd ~/catkin_ws/src
+```
+```
+git clone https://github.com/rigbetellabs/tortoisebot.git
+```
+```
+cd ~/catkin_ws/
+```
+
+```
+catkin_make
+```
+```
+source /opt/ros/noetic/setup.bash
+```
+```
+source ~/catkin_ws/devel/setup.bash
+```
+
+
+
+
 ## 1.4 Configure Master-Slave Communication in Tortoisebot: 
 
 _**Pre-requisites:**_ Must have ROS installed!!
@@ -162,56 +215,6 @@ export ROS_HOSTNAME={ip of System}
 echo "export ROS_HOSTNAME={ip of System}" >> ~/.bashrc
 ```
 Once done restart your existing terminals
-
-## 3. Create ROS Workspace
-
-```
-source /opt/ros/noetic/setup.bash
-```
-
-```
-mkdir -p ~/catkin_ws/src
-```
-
-```
-cd ~/catkin_ws/
-```
-
-```
-catkin_make
-```
-
-```
-~/catkin_ws/devel/setup.bash
-```
-
-## 4. Install Dependencies
-```
-sudo apt-get install ros-melodic-joy ros-melodic-teleop-twist-joy ros-melodic-teleop-twist-keyboard ros-melodic-amcl ros-melodic-map-server ros-melodic-move-base ros-melodic-urdf ros-melodic-xacro ros-melodic-rqt-image-view ros-melodic-gmapping ros-melodic-navigation ros-melodic-joint-state-publisher ros-melodic-robot-state-publisher ros-melodic-slam-gmapping ros-melodic-dwa-local-planner ros-melodic-joint-state-publisher-gui ros-melodic-cartographer-ros ros-melodic-cartographer-rviz
-```
-
-## 5. Clone Repository
-
-```
-cd ~/catkin_ws/src
-```
-```
-git clone https://github.com/rigbetellabs/tortoisebot.git
-```
-```
-cd ~/catkin_ws/
-```
-
-```
-catkin_make
-```
-```
-source /opt/ros/noetic/setup.bash
-```
-```
-source ~/catkin_ws/devel/setup.bash
-```
-
 
 
 # 6. Running Demos
