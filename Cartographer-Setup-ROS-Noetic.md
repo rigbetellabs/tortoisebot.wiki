@@ -66,7 +66,7 @@ source ~/catkin_ws/devel/setup.bash
 ### Demos
 - Git Clone The Repo for Noetic
 ```
-git clone -b https://github.com/rigbetellabs/tortoisebot.git
+git clone -b noetic https://github.com/rigbetellabs/tortoisebot.git
 ```
 - Generating a MAP 
 ```
