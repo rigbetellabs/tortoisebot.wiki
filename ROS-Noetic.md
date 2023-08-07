@@ -1,7 +1,6 @@
 # Under Development - you can refer to ros2 setup and demo
 
-# 1. Wifi And Master Slave
-# 1.1 wifi Setup
+# 1. Wifi Setup
 
 #### Setting up your wifi ssid and password in the image file
 
@@ -31,7 +30,7 @@ wlan0:
 
 
 
-## 3. Create ROS Workspace
+## 2. Create ROS Workspace
 
 ```
 source /opt/ros/noetic/setup.bash
@@ -52,16 +51,16 @@ catkin_make
 ```
 ~/catkin_ws/devel/setup.bash
 ```
-# 4. Install Dependencies
+# 3. Install Dependencies
 
-## 4.1 Cartographer Installation
+## 3.1 Cartographer Installation
 ## https://github.com/rigbetellabs/tortoisebot/wiki/Cartographer-Setup-ROS-Noetic
 
-## 4.2 Other Dependencies 
+## 3.2 Other Dependencies 
 ```
 sudo apt-get install ros-noetic-joy ros-noetic-teleop-twist-joy ros-noetic-teleop-twist-keyboard ros-noetic-amcl ros-noetic-map-server ros-noetic-move-base ros-noetic-urdf ros-noetic-xacro ros-noetic-rqt-image-view ros-noetic-gmapping ros-noetic-navigation ros-noetic-joint-state-publisher ros-noetic-robot-state-publisher ros-noetic-slam-gmapping ros-noetic-dwa-local-planner ros-noetic-joint-state-publisher-gui
 ```
-## 5. Clone Repository
+## 4. Clone Repository
 
 ```
 cd ~/catkin_ws/src
@@ -84,7 +83,7 @@ source ~/catkin_ws/devel/setup.bash
 ```
 
 
-## 1.2 Configure Master-Slave Communication in Tortoisebot: 
+## 5. Configure Master-Slave Communication in Tortoisebot: 
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
@@ -115,15 +114,15 @@ Once done restart your existing terminals
 
 *** 
 
-# 2. Server PC Setup
-## 2.1 Configure Master-Slave Communication on System (Laptop/PC): 
+# 6. Server PC Setup
+## 6.1 Configure Master-Slave Communication on System (Laptop/PC): 
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
 For communication with the **TortoiseBot** we need to establish a **Master-Slave** Communication between TortoiseBot and our system.
 
 
-### 2.1.1 **For Dual Booted system**
+### 6.1.1 **For Dual Booted system**
 
 This can be done in either of the two ways:
 1. Opening the **_.bashrc_** file manually
@@ -150,8 +149,8 @@ echo "export ROS_HOSTNAME={ip of System}" >> ~/.bashrc
 ```
 Once done restart your existing terminals
 
-### 2.1.2 **For Virtual Machine setup**
-If using Virtual Machine image:
+### 6.1.2 **For Virtual Machine setup**
+If using a Virtual Machine image:
 - [Download](https://drive.google.com/drive/folders/1D-jwICnHz-bt0atKJ7oDziDb-vxjzIzQ?usp=sharing) this specific pre-setup Virtual machine Image which is zipped and then unzip into a folder on your PC.
 - [Download](https://www.vmware.com/in/products/workstation-player/workstation-player-evaluation.html) and open VMware Workstation Player
 - Choose '_Open a Virtual Machine_' 
@@ -161,12 +160,12 @@ If using Virtual Machine image:
 
 *** 
 
-# 6. Running Demos
+# 7. Running Demos
 
 # TortoiseBot DEMO Guide
 Let us explore some applications of TortoiseBot and understand how to perform Mapping, SLAM, etc on it.
 
-## 6.1 Connecting to Robot
+## 7.1 Connecting to Robot
 
 The first thing you need to do is to access your robot through **SSH**.\
 This connects a specific terminal on your PC to the robot so that you can run commands in the robot's terminal.\
@@ -182,7 +181,7 @@ tortoisebot@ubuntu
 
 Now, in this case, our Robot is our master. So you need to make sure that roscore or a roslaunch file is running on your pi before you run anything on the PC's terminal or else it won't work!
 
-## 6.2 Simulation
+## 7.2 Simulation
 
 Let's first start with setting up the **Simulation** and getting a gist of the surrounding. This is not a necessary step, but we recommend it so that you get a complete **3D View** of the surroundings and understand it.
 
@@ -212,7 +211,7 @@ and then control the robot using the keys printed on the terminal to move the ro
 
 ![https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/002.png](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/002.png)
 
-## 6.3 Setting Up TortoiseBot
+## 7.3 Setting Up TortoiseBot
 
 Firstly, you should initialize the robot and all its **sensors**. To do so, enter the following in the **raspberry pi terminal.**
 
@@ -230,7 +229,7 @@ There you have your Robot ready to **go!!!**
 
 For using the **Camera Node**  and its Visualisation in **RQT Image View** run the following command and then subscribe to /camera topic  ****
 
-## 6.4 Visualizing Sensor Data
+## 7.4 Visualizing Sensor Data
 
 Now that everything is set up, you can visualize data from various sensors on your robot like **LiDAR** and **Camera**. To visualize the data, we will be using **RViz**. To open up RViz, run the following command on your PC's terminal
 
@@ -263,7 +262,7 @@ rosrun tortoisebot_control tortoisebot_teleop_key.py
 
 ![https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/005.png](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/005.png)
 
-## 6.5 Generating Map of the Surrounding
+## 7.5 Generating Map of the Surrounding
 
 To generate a map of the surrounding, first, run the bringup.launch on Robot's terminal
 
@@ -303,7 +302,7 @@ rosrun map_server map_saver -f my_map
 
 Now a pgm and yml file of your map will be created in the maps folder
 
-## 6.6 Heading towards Autonomous Navigation
+## 7.6 Heading towards Autonomous Navigation
 
 Once we have generated our map, we are all set to automatically navigate our robot in the surrounding without any human intervention. To run the autonomous navigation script, first, make sure your robot is placed just on the **central zebra crossing** and then run the following command on the robot's terminal to start the robot.
 
