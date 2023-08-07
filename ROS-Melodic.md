@@ -1,7 +1,7 @@
 # Under development - look for server pc setup and demos
 
 
-### 2.1.2 **For Virtual Machine setup**
+## 1. For Virtual Machine setup
 If using a Virtual Machine image:
 - [Download](https://drive.google.com/drive/folders/1D-jwICnHz-bt0atKJ7oDziDb-vxjzIzQ?usp=sharing) this specific pre-setup Virtual machine Image which is zipped and then unzip into a folder on your PC.
 - [Download](https://www.vmware.com/in/products/workstation-player/workstation-player-evaluation.html) and open VMware Workstation Player
