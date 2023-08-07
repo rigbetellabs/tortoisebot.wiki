@@ -1,7 +1,7 @@
 # Under development - look for server pc setup and demos
 
 
-## 1. For Virtual Machine setup
+# 1. For Virtual Machine setup
 If using a Virtual Machine image:
 - [Download](https://drive.google.com/drive/folders/1D-jwICnHz-bt0atKJ7oDziDb-vxjzIzQ?usp=sharing) this specific pre-setup Virtual machine Image which is zipped and then unzip into a folder on your PC.
 - [Download](https://www.vmware.com/in/products/workstation-player/workstation-player-evaluation.html) and open VMware Workstation Player
@@ -12,7 +12,7 @@ If using a Virtual Machine image:
 
 *** 
 
-## 2. Loading Raspberry Pi Image on your SD Card
+# 2. Loading Raspberry Pi Image on your SD Card
 
 If you are already using the SD card provided in the TortoiseBot package, you can skip this step. 
 But if you're building your own TortoiseBot, or have managed to screw up the inbuilt OS provided in the TortoiseBot package then you can use this step to load up the Raspberry Pi Image on your SD card. 
@@ -97,7 +97,7 @@ Look for the Raspberry IP address and use it to log into the VNC
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/004.jpg)
 
 
-## 3. Create ROS Workspace
+# 3. Create ROS Workspace
 
 ```
 source /opt/ros/noetic/setup.bash
@@ -119,12 +119,12 @@ catkin_make
 ~/catkin_ws/devel/setup.bash
 ```
 
-## 4. Install Dependencies
+# 4. Install Dependencies
 ```
 sudo apt-get install ros-melodic-joy ros-melodic-teleop-twist-joy ros-melodic-teleop-twist-keyboard ros-melodic-amcl ros-melodic-map-server ros-melodic-move-base ros-melodic-urdf ros-melodic-xacro ros-melodic-rqt-image-view ros-melodic-gmapping ros-melodic-navigation ros-melodic-joint-state-publisher ros-melodic-robot-state-publisher ros-melodic-slam-gmapping ros-melodic-dwa-local-planner ros-melodic-joint-state-publisher-gui ros-melodic-cartographer-ros ros-melodic-cartographer-rviz
 ```
 
-## 5. Clone Repository
+# 5. Clone Repository
 
 ```
 cd ~/catkin_ws/src
@@ -147,7 +147,7 @@ source ~/catkin_ws/devel/setup.bash
 ```
 
 
-## 6. Configure Master-Slave Communication in Tortoisebot: 
+# 6. Configure Master-Slave Communication in Tortoisebot: 
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
