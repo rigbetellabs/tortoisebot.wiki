@@ -6,10 +6,11 @@ The Wiki is divided into several sections as per different topics and is constan
 
 1. [Getting Started](https://github.com/rigbetellabs/tortoisebot/wiki/1.-Getting-Started)
 2. [Hardware Assembly](https://github.com/rigbetellabs/tortoisebot/wiki/2.-Hardware-Assembly)
-2. [Cartographer](https://github.com/rigbetellabs/tortoisebot/wiki/Cartographer-Setup-ROS-Noetic)
-3. [ROS Melodic](https://github.com/rigbetellabs/tortoisebot/wiki/ROS-Melodic)
-4. [ROS Noetic](https://github.com/rigbetellabs/tortoisebot/wiki/ROS-Noetic)
-5. [ROS 2](https://github.com/rigbetellabs/tortoisebot/wiki/ROS-2)
+3. [Cartographer Setup ROS Noetic](https://github.com/rigbetellabs/tortoisebot/wiki/Cartographer-Setup-ROS-Noetic)
+4. [ROS Melodic](https://github.com/rigbetellabs/tortoisebot/wiki/ROS-Melodic)
+5. [ROS Noetic](https://github.com/rigbetellabs/tortoisebot/wiki/ROS-Noetic)
+6. [ROS 2](https://github.com/rigbetellabs/tortoisebot/wiki/ROS-2)
+
 [Join](https://discord.gg/qDuCSMTjvN) our community for Free. Post your projects or ask questions if you need any help.
 
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/packaging/pack_back.png)
