@@ -11,6 +11,7 @@ The Wiki is divided into several sections as per different topics and is constan
 5. [ROS Noetic](https://github.com/rigbetellabs/tortoisebot/wiki/ROS-Noetic)
 6. [ROS 2](https://github.com/rigbetellabs/tortoisebot/wiki/ROS-2)
 
-![Join](https://discord.gg/qDuCSMTjvN) our community for Free. Post your projects or ask questions if you need any help.
+
+[Join](https://discord.gg/qDuCSMTjvN) our community for Free. Post your projects or ask questions if you need any help.
 
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/packaging/pack_back.png)
