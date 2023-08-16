@@ -90,7 +90,7 @@ _**Pre-requisites:**_ Must have ROS installed!!
 
 For communication with the **TortoiseBot** we need to establish a **Master-Slave** Communication. This can be done in either of the two ways, open .bashrc file manually using display with raspberry pi or do ssh into raspberry pi:
 
-## 1. Opening the **_.bashrc_** file manually using display.
+## 5.1.1 Opening the **_.bashrc_** file manually using display.
 - Open the **_home directory_** of your Raspberry Pi.
 - Press **Ctrl + H** to unhide the files as **_.bashrc_** is a hidden file
 - Add the below commands at the end of **_.bashrc_**
@@ -101,7 +101,7 @@ export ROS_HOSTNAME={ip of TortoiseBot}
 - Please change the {ip of TortoiseBot} section with the IP address of your TortoiseBot found earlier.
 - Save and exit the file
 
-## 2. Or by using a Terminal ssh
+## 5.1.2 Or by using a Terminal ssh
 - ssh into raspberry pi using the below command
 ```
 ssh tortoisebot@ip_address
@@ -120,15 +120,15 @@ Once done restart your existing terminals
 
 *** 
 
-# 6. Server PC Setup
-## 6.1 Configure Master-Slave Communication on System (Laptop/PC): 
+# 5.2. On Pc Side
+##  Configure Master-Slave Communication on System (Laptop/PC): 
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
 For communication with the **TortoiseBot** we need to establish a **Master-Slave** Communication between TortoiseBot and our system.
 
 
-### 6.1.1 **For Dual Booted system**
+## 5.2.1 Using GUI interface
 
 This can be done in either of the two ways:
 1. Opening the **_.bashrc_** file manually
@@ -143,7 +143,7 @@ export ROS_HOSTNAME={ip of System}
 - And please change the {ip of system} section with the IP address of your Laptop/PC.
 - Save and exit the file
 
-2. Or by using a Terminal
+## 5.2.2 By using a Terminal
 - Open a new terminal on your system (Laptop / PC / VM).
 - Copy the following commands and paste them into the terminal.
 - Change the IP address section with your robot and system's IP appropriately and hit enter to execute them. 
