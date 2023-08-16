@@ -116,6 +116,10 @@ ssh tortoisebot@ip_address
 echo "export ROS_HOSTNAME={ip of TortoiseBot}" >> ~/.bashrc
 ```
 
+```
+source .bashrc
+```
+
 Once done restart your existing terminals
 
 *** 
@@ -125,8 +129,7 @@ Once done restart your existing terminals
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
-For communication with the **TortoiseBot** we need to establish a **Master-Slave** Communication between TortoiseBot and our system.
-
+For communication with the **TortoiseBot** we need to establish a **Master-Slave** Communication between TortoiseBot and our system. We can do it using two ways using a GUI interface or using the terminal.
 
 ## 5.2.1 Using GUI interface
 
