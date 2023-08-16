@@ -130,7 +130,7 @@ For communication with the **TortoiseBot** we need to establish a **Master-Slave
 
 ## 5.2.1 Using GUI interface
 
-This can be done in either of the two ways:
+This can be done in either of two ways:
 1. Opening the **_.bashrc_** file manually
 - Open the **_home directory_** of your system (Laptop / PC / VM).
 - Press **Ctrl + H** to unhide the files as **_.bashrc_** is a hidden file
