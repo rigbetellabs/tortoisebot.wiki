@@ -84,6 +84,7 @@ sudo apt-get install ros-noetic-joy ros-noetic-teleop-twist-joy ros-noetic-teleo
 ```
 
 # 5. Configure Master-Slave Communication: 
+
 # 5.1 on raspberry pi side
 
 _**Pre-requisites:**_ Must have ROS installed!!
@@ -99,6 +100,10 @@ export ROS_MASTER_URI=http://{ip of TortoiseBot}:11311
 export ROS_HOSTNAME={ip of TortoiseBot} 
 ```
 - Please change the {ip of TortoiseBot} section with the IP address of your TortoiseBot found earlier.
+   - for checking the IP address you can use the below command
+   ```
+   hostname -I
+   ```
 - Save and exit the file
 
 ## 5.1.2 Or by using a Terminal ssh
@@ -133,8 +138,6 @@ For communication with the **TortoiseBot** we need to establish a **Master-Slave
 
 ## 5.2.1 Using GUI interface
 
-This can be done in either of two ways:
-1. Opening the **_.bashrc_** file manually
 - Open the **_home directory_** of your system (Laptop / PC / VM).
 - Press **Ctrl + H** to unhide the files as **_.bashrc_** is a hidden file
 - Add the below commands at the end of **_.bashrc_**
