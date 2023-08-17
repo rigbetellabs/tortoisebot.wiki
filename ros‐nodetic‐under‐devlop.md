@@ -129,7 +129,7 @@ Once done restart your existing terminals
 
 *** 
 
-# 5.2. On Pc Side
+# 5.2 On Pc Side
 ##  Configure Master-Slave Communication on System (Laptop/PC): 
 
 _**Pre-requisites:**_ Must have ROS installed!!
@@ -149,7 +149,7 @@ export ROS_HOSTNAME={ip of System}
 - And please change the {ip of system} section with the IP address of your Laptop/PC.
 - Save and exit the file
 
-## 5.2.2 By using a Terminal
+## 5.2.2 Or By using a Terminal
 - Open a new terminal on your system (Laptop / PC / VM).
 - Copy the following commands and paste them into the terminal.
 - Change the IP address section with your robot and system's IP appropriately and hit enter to execute them. 
