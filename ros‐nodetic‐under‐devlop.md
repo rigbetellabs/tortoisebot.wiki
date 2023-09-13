@@ -30,6 +30,23 @@ wlan0:
 
 - #### The above steps will add your WiFi network credentials to the robot's configuration file, allowing it to connect to your WiFi network.
 
+## 2.3 Configure Pi with VNC
+
+***
+- Use the [Android App to Find IP](https://play.google.com/store/apps/details?id=com.whousemywifi.wifiscanner.networkscanner)
+Open the app and Scan the network; the app will capture all the registered devices with your Network
+
+![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/001.jpeg)
+
+Look for the Raspberry IP address and use it to log into the VNC
+ 
+![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/002.jpeg)
+
+- Use the [WIFI default gateway](http://192.168.1.1/) Open the Network Section and look for the Raspberry IP Address
+
+![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/003.jpg)
+
+
 # 2. Create ROS Workspace
 
 ```
