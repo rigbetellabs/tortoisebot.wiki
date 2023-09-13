@@ -30,7 +30,7 @@ wlan0:
 
 - #### The above steps will add your WiFi network credentials to the robot's configuration file, allowing it to connect to your WiFi network.
 
-## 2.3 Configure Pi with VNC
+## 2.3 Check for IP address of Raspberry pi 
 
 ***
 - Use the [Android App to Find IP](https://play.google.com/store/apps/details?id=com.whousemywifi.wifiscanner.networkscanner)
