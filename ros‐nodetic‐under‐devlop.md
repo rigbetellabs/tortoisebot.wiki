@@ -47,7 +47,7 @@ Look for the Raspberry IP address and use it to log into the VNC
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/003.jpg)
 
 
-# 2. Create ROS Workspace
+# 2. Create ROS Workspace on pc
 
 ```
 source /opt/ros/noetic/setup.bash
@@ -69,7 +69,7 @@ catkin_make
 ~/catkin_ws/devel/setup.bash
 ```
 
-# 3. Clone Repository
+# 3. Clone Repository on pc
 
 ```
 cd ~/catkin_ws/src
