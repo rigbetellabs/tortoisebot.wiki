@@ -250,7 +250,7 @@ For using the **Camera Node**  and its Visualisation in **RQT Image View** run t
 
 ## 6.2.2 Visualizing Sensor Data
 
-Now that everything is set up, you can visualize data from various sensors on your robot like **LiDAR** and **Camera**. To visualize the data, we will be using **RViz**. To open up RViz, run the following command on your PC's terminal
+Now that everything is set up, you can visualize data from various sensors on your robot like **LiDAR** and **Camera**. To visualize the data, we will be using **RViz**. To open up RViz, run the following command on your **PC's terminal**
 
 ```bash
 roslaunch tortoisebot_slam view_sensors.launch
