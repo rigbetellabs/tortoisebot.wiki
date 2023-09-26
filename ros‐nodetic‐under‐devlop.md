@@ -69,7 +69,7 @@ catkin_make
 ~/catkin_ws/devel/setup.bash
 ```
 
-# 3. Clone Repository
+## 3. Clone Repository
 
 ```
 cd ~/catkin_ws/src
@@ -90,7 +90,7 @@ source /opt/ros/noetic/setup.bash
 ```
 source ~/catkin_ws/devel/setup.bash
 ```
-# 4. Install Dependencies
+## 4. Install Dependencies
 
 ## 4.1 Cartographer Installation
 ## https://github.com/rigbetellabs/tortoisebot/wiki/Cartographer-Setup-ROS-Noetic
@@ -100,9 +100,9 @@ source ~/catkin_ws/devel/setup.bash
 sudo apt-get install ros-noetic-joy ros-noetic-teleop-twist-joy ros-noetic-teleop-twist-keyboard ros-noetic-amcl ros-noetic-map-server ros-noetic-move-base ros-noetic-urdf ros-noetic-xacro ros-noetic-rqt-image-view ros-noetic-gmapping ros-noetic-navigation ros-noetic-joint-state-publisher ros-noetic-robot-state-publisher ros-noetic-slam-gmapping ros-noetic-dwa-local-planner ros-noetic-joint-state-publisher-gui
 ```
 
-# 5. Configure Master-Slave Communication: 
+## 5. Configure Master-Slave Communication: 
 
-# 5.1 on raspberry pi side
+## 5.1 on raspberry pi side
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
@@ -146,7 +146,7 @@ Once done restart your existing terminals
 
 *** 
 
-# 5.2 On Pc Side
+## 5.2 On Pc Side
 ##  Configure Master-Slave Communication on System (Laptop/PC): 
 
 _**Pre-requisites:**_ Must have ROS installed!!
@@ -178,7 +178,7 @@ echo "export ROS_HOSTNAME={ip of System}" >> ~/.bashrc
 ```
 Once done restart your existing terminals
 
-# 7. Running Demos
+## 7. Running Demos
 
 # TortoiseBot DEMO Guide
 Let us explore some applications of TortoiseBot and understand how to perform Mapping, SLAM, etc on it.
