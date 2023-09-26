@@ -184,7 +184,7 @@ Once done restart your existing terminals
 Let us explore some applications of TortoiseBot and understand how to perform Mapping, SLAM, etc on it.
 
 
-## 6.1 Simulation
+# 6.1 Simulation
 
 Let's first start with setting up the **Simulation** and getting a gist of the surrounding. This is not a necessary step, but we recommend it so that you get a complete **3D View** of the surroundings and understand it.
 
@@ -214,7 +214,7 @@ and then control the robot using the keys printed on the terminal to move the ro
 
 ![https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/002.png](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/002.png)
 
-## 6.2 Real Robot
+# 6.2 Real Robot
 
 ## 6.2.1 Connecting to Robot
 
