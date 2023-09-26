@@ -102,7 +102,7 @@ sudo apt-get install ros-noetic-joy ros-noetic-teleop-twist-joy ros-noetic-teleo
 
 # 5. Configure Master-Slave Communication: 
 
-## 5.1 on raspberry pi side
+# 5.1 on raspberry pi side
 
 _**Pre-requisites:**_ Must have ROS installed!!
 
@@ -146,7 +146,7 @@ Once done restart your existing terminals
 
 *** 
 
-## 5.2 On Pc Side
+# 5.2 On Pc Side
 ##  Configure Master-Slave Communication on System (Laptop/PC): 
 
 _**Pre-requisites:**_ Must have ROS installed!!
