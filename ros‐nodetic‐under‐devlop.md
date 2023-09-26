@@ -178,9 +178,9 @@ echo "export ROS_HOSTNAME={ip of System}" >> ~/.bashrc
 ```
 Once done restart your existing terminals
 
-## 6. Running Demos
+# 6. Running Demos
 
-# TortoiseBot DEMO Guide
+## TortoiseBot DEMO Guide
 Let us explore some applications of TortoiseBot and understand how to perform Mapping, SLAM, etc on it.
 
 
