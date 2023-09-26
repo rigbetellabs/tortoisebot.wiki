@@ -2,7 +2,7 @@ under devlopment
 
 # Under Development - you can refer to ros2 setup and demo
 
-# 1. Wifi Setup
+## 1. Wifi Setup
 
 #### Setting up your wifi ssid and password in the image file
 
@@ -30,7 +30,7 @@ wlan0:
 
 - #### The above steps will add your WiFi network credentials to the robot's configuration file, allowing it to connect to your WiFi network.
 
-## 2.3 Check for IP address of Raspberry pi 
+## 1.2 Check for IP address of Raspberry pi 
 
 ***
 - Use the [Android App to Find IP](https://play.google.com/store/apps/details?id=com.whousemywifi.wifiscanner.networkscanner)
@@ -47,7 +47,7 @@ Look for the Raspberry IP address and use it to log into the VNC
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_setup/003.jpg)
 
 
-# 2. Create ROS Workspace
+## 2. Create ROS Workspace
 
 ```
 source /opt/ros/noetic/setup.bash
