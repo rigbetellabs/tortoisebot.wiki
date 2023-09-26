@@ -93,7 +93,7 @@ source ~/catkin_ws/devel/setup.bash
 # 4. Install Dependencies
 
 ## 4.1 Cartographer Installation
-## https://github.com/rigbetellabs/tortoisebot/wiki/Cartographer-Setup-ROS-Noetic
+## https://github.com/rigbetellabs/tortoisebot/wiki/6.-Cartographer-Setup-ROS-Noetic
 
 ## 4.2 Other Dependencies 
 ```
