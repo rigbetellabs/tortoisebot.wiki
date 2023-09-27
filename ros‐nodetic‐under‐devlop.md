@@ -249,13 +249,23 @@ rosrun tortoisebot_control tortoisebot_teleop_key.py
 
 ## 6.1.2 Generating Map of the Surrounding
 
+
+
 To generate a map of the surrounding, first, run the bringup.launch on Robot's terminal
 
+First, **run roscore in the first terminal
+
 ```bash
-roslaunch tortoisebot_firmware bringup.launch
+roscore
 ```
 
-Then run server_bringup.launch on the PC
+Then, open up second terminal and type the following command:
+
+```bash
+roslaunch tortoisebot_gazebo tortoisebot_playground.launch
+```
+
+Then run server_bringup.launch on the second terminal
 
 ```bash
 roslaunch tortoisebot_firmware server_bringup.launch
@@ -291,8 +301,16 @@ Now a pgm and yml file of your map will be created in the maps folder
 
 Once we have generated our map, we are all set to automatically navigate our robot in the surrounding without any human intervention. To run the autonomous navigation script, first, make sure your robot is placed just on the **central zebra crossing** and then run the following command on the robot's terminal to start the robot.
 
+First, **run roscore in the first terminal
+
 ```bash
-roslaunch tortoisebot_firmware bringup.launch
+roscore
+```
+
+Then, open up second terminal and type the following command:
+
+```bash
+roslaunch tortoisebot_gazebo tortoisebot_playground.launch
 ```
 
 Then run server_bringup.launch on the PC
