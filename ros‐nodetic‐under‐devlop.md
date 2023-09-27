@@ -188,13 +188,13 @@ Let us explore some applications of TortoiseBot and understand how to perform Ma
 
 Let's first start with setting up the **Simulation** and getting a gist of the surrounding. This is not a necessary step, but we recommend it so that you get a complete **3D View** of the surroundings and understand it.
 
-First, **run roscore in the terminal of pi** (the terminal you created by following the above step)
+First, **run roscore in the first terminal
 
 ```bash
 roscore
 ```
 
-Then, open up a terminal in your **Remote PC** and type the following command:
+Then, open up second terminal and type the following command:
 
 ```bash
 roslaunch tortoisebot_gazebo tortoisebot_playground.launch
@@ -214,7 +214,7 @@ and then control the robot using the keys printed on the terminal to move the ro
 
 ![https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/002.png](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/002.png)
 
-##  Visualizing Sensor Data
+## 6.1.1  Visualizing Sensor Data
 
 Now that everything is set up, you can visualize data from various sensors on your robot like **LiDAR** and **Camera**. To visualize the data, we will be using **RViz**. To open up RViz, run the following command on your **PC's terminal**
 
@@ -247,7 +247,7 @@ rosrun tortoisebot_control tortoisebot_teleop_key.py
 
 ![https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/005.png](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/tortoiseBot_demo/005.png)
 
-## 7.5 Generating Map of the Surrounding
+## 6.1.2 Generating Map of the Surrounding
 
 To generate a map of the surrounding, first, run the bringup.launch on Robot's terminal
 
@@ -287,7 +287,7 @@ rosrun map_server map_saver -f my_map
 
 Now a pgm and yml file of your map will be created in the maps folder
 
-## 7.6 Heading towards Autonomous Navigation
+## 6.1.3 Heading towards Autonomous Navigation
 
 Once we have generated our map, we are all set to automatically navigate our robot in the surrounding without any human intervention. To run the autonomous navigation script, first, make sure your robot is placed just on the **central zebra crossing** and then run the following command on the robot's terminal to start the robot.
 
