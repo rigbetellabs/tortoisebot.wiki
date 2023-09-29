@@ -1,4 +1,4 @@
-# Custom image flash
+# write a custom image to the sd card
 
 ## 1. Connect sd card reader to the pc
 ## 2. Open raspberry pi imager
