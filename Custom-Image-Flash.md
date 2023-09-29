@@ -11,5 +11,7 @@
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/imager3.png)
 
 ## 5. Select choose storage
+![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/imager1.png)
+
 ## 6. select storage of sd card 
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/imager4.png)
