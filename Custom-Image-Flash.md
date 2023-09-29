@@ -3,7 +3,7 @@
 ## 1. Connect sd card reader to the pc
 ## 2. Open raspberry pi imager
 ## 3. Select choose OS 
-![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/imager2.png)
+![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/imager1.png)
 
 ## 4. Select the custom image
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/imager2.png)
