@@ -16,4 +16,9 @@
 ## 6. select storage of sd card 
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/imager4.png)
 
+## 7. wifi setup
+![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/wifi1.png)
+
+![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/wifi2.png)
+
 ## 7. Then press the write button , enter the password of PC if flashing from Ubuntu .
