@@ -17,6 +17,9 @@
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/imager4.png)
 
 ## 7. wifi setup
+
+The Advanced Options menu makes it easy to set up different network settings without having to edit them manually after setting up your Raspberry Pi. You can choose a name for your Pi and turn on SSH, which lets you control your Pi from another device.
+
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/wifi1.png)
 
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/wifi2.png)
