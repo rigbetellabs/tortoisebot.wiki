@@ -28,4 +28,5 @@ You can also set up your Wi-Fi here by entering your Wi-Fi name (SSID) and passw
 
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/wifi2.png)
 
-## 7. Then press the write button , enter the password of PC if flashing from Ubuntu .
+## 8. Once you have entered your details, click ‘Save’ and then ‘Write’ to flash your SD card!
+Eject your SD card and insert it into your Raspberry Pi to continue to the next step.
