@@ -22,6 +22,10 @@ The Advanced Options menu makes it easy to set up different network settings wit
 
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/wifi1.png)
 
+We suggest using a password for SSH to make remote connections easier. If you want to use public keys, there's more information available.
+
+You can also set up your Wi-Fi here by entering your Wi-Fi name (SSID) and password. This way, your Raspberry Pi will connect to the internet automatically when it starts. If you're using an ethernet cable to connect, you don't need to do this step.
+
 ![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/custom_image_flash_imager/wifi2.png)
 
 ## 7. Then press the write button , enter the password of PC if flashing from Ubuntu .
