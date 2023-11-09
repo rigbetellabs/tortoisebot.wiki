@@ -1,4 +1,6 @@
 # write a custom image to the sd card
+## Download the custom img from the link below
+  https://drive.google.com/file/d/1eppiNjwf6O-C5OBTh4oy_RrwLmF62Ztp/view
 
 ## 1. Connect sd card reader to the pc
 ## 2. Open raspberry pi imager
