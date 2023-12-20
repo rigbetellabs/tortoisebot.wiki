@@ -1,8 +1,16 @@
 ## Features
 
-Follow this tutorial to know [how to dual boot your PC](https://www.youtube.com/watch?v=k7vns-5FFmM) with Ubuntu or simply download this [VM ware image file](https://drive.google.com/drive/folders/1D-jwICnHz-bt0atKJ7oDziDb-vxjzIzQ) and load it on a virtual machine in your PC. More details on how to set up these will be posted soon [here]().
+cost effective, compact size ros,ros2,sensors,autonomous navigation, slam 
+
 
 ## 2.1 [Specifications](#Specifications)
+
+Items - value
+
+
+### 2.1.1 Hardware Specifications - linear speed, angular speed, payload , power connections , battery backup ,liadar range , firmware , power adaptor etc.
+
+dimensions
 
 
 ## 2.2 [Components](#Components)
@@ -38,11 +46,6 @@ So just make sure you have everything with you according to this table:
 | M2 Nuts                   |                                           | 2        |
 | Screw Driver              | 2 in 1 Flat and Philips Head Screw Driver with Tester | 1 |
 | LiDAR Kit                 | with LiDAR module, USB Cable and Data Convertor Box | 1 |
-
-
-
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=XrrKOD5zJEI&list=PLvepAZtACmcsNKpS8LyuI6mlZvg1_1Wla)
 
 
 
