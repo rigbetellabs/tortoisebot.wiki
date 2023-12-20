@@ -8,7 +8,7 @@ The Wiki is divided into several sections as per different topics and is constan
 2. [Hardware Assembly](https://github.com/rigbetellabs/tortoisebot/wiki/2.-Hardware-Assembly)
 3. [ROS Melodic](https://github.com/rigbetellabs/tortoisebot/wiki/3.-ROS-Melodic)
 4. [ROS Noetic](https://github.com/rigbetellabs/tortoisebot/wiki/4.-ROS-Noetic)
-5. [ROS 2](https://github.com/rigbetellabs/tortoisebot/wiki/5.-ROS-2)
+5. [ROS 2](https://github.com/rigbetellabs/tortoisebot/wiki/5.-ROS2)
 6. [Cartographer Setup ROS Noetic](https://github.com/rigbetellabs/tortoisebot/wiki/6.-Cartographer-Setup-ROS-Noetic)
 
 
