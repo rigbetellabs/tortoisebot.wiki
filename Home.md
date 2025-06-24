@@ -13,5 +13,3 @@ The Wiki is divided into several sections as per different topics and is constan
 
 
 [Join](https://discord.gg/qDuCSMTjvN) our community for Free. Post your projects or ask questions if you need any help.
-
-![](https://github.com/rigbetellabs/tortoisebot_docs/blob/master/imgs/packaging/pack_back.png)
